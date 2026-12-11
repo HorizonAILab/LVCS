@@ -69,8 +69,8 @@ LVCS/
 ├── demo/
 │   └── run_demo.m
 ├── src/
-│   ├── LVCS.m                # Original solver
-│   ├── LVCS_Adam.m           # Adam-accelerated solver
+│   ├── LVCS.m                # Original version
+│   ├── LVCS_Adam.m           # Adam-accelerated branch
 │   ├── select_parameters.m   # Cross-validation
 │   ├── predict_labels.m      # Prediction
 │   ├── OnehotLabel.m
